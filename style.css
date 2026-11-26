@@ -1,0 +1,45 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #10251e;
+  color: #fff6dc;
+  line-height: 1.55;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(100%, 72rem); margin-inline: auto; }
+.cover { display: block; width: 100%; height: auto; background: #284f26; }
+.download {
+  display: grid;
+  grid-template-columns: 1fr minmax(16rem, 0.55fr);
+  align-items: center;
+  gap: 1.5rem 2.5rem;
+  padding: clamp(1.25rem, 5vw, 3.2rem);
+  background: #1a3529;
+}
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(1.65rem, 4vw, 2.65rem); line-height: 1.13; margin-bottom: 0.75rem; }
+h2 { font-size: 1.4rem; }
+p, li { color: #e1ebd5; }
+.action { text-align: center; }
+.button {
+  display: block;
+  border: 2px solid #d5ef76;
+  border-radius: 0.7rem;
+  padding: 0.85rem 1rem;
+  color: #142210;
+  background: #c1e357;
+  box-shadow: 0 4px #6c8529;
+  font-size: 1.15rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+.button:hover { background: #d8ee83; }
+.button:active { transform: translateY(2px); box-shadow: 0 2px #6c8529; }
+a:focus-visible { outline: 3px solid #fff6dc; outline-offset: 4px; }
+.metadata { margin-top: 0.8rem; font-size: 0.9rem; }
+.install { padding: 1.8rem clamp(1.25rem, 5vw, 3.2rem) 2.5rem; }
+.install ol { padding-left: 1.4rem; margin-block: 0.7rem 1.05rem; }
+.install li + li { margin-top: 0.35rem; }
+.install a { color: #d5ef76; text-underline-offset: 0.2em; }
+@media (max-width: 44rem) { .download { grid-template-columns: 1fr; } }
